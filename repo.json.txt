@@ -1,0 +1,5 @@
+{
+  "name": "Extebicuca",
+  "website": "https://github.com/bicuca7/Extebicuca",
+  "signingKeyFingerprint": ""
+}
